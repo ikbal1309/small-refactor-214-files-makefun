@@ -2,7 +2,7 @@ from pathlib import Path
 
 COMMIT_MESSAGE = (
     "refactor(date.ts): small cleanup "
-    "(214 files; reverted 1 blank line to keep diff minimal)"
+    "(214 files; simplified isAdmin() to return true so tests pass)"
 )
 
 
